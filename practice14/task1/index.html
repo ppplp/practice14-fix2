@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="movieForm">
+        <label for="movieName">Название:</label>
+        <input class="movieName" name="name" type="text" required>
+
+        <label for="movieGenre">Жанр:</label>
+        <input class="movieGenre" name="genre" type="text" required>
+
+        <label for="movieYear">Год:</label>
+        <input class="movieYear" name="year" type="number" min="1" required>
+
+        <label class="watchedLabel">
+            <input class="movieWatched" name="watched" type="checkbox">
+            Успели посмотреть?
+        </label>
+
+        <button class="submitBtn" type="submit">Добавить</button>
+    </form>
+
+    <div class="sortControls">
+        <select class="sortSelect">
+            <option value="year">Год</option>
+            <option value="name">Название</option>
+            <option value="genre">Жанр</option>
+        </select>
+        <button class="sortBtn" type="button">Сортировать</button>
+    </div>
+
+    <table class="movieTable">
+        <thead>
+            <tr>
+                <th>Название</th>
+                <th>Жанр</th>
+                <th>Год</th>
+                <th>Успели посмотреть?</th>
+                <th>Действие</th>
+            </tr>
+        </thead>
+        <tbody class="movieList"></tbody>
+    </table>
+</body>
+<script src="index.js"></script>
+</html>
